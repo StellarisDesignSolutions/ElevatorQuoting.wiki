@@ -2,7 +2,7 @@ The Elevator Quoting project is intended to showcase the potential of Solution A
 
 Initial builds of this software will enable rapid quoting iterations, and will improve the ability of salespeople to provide accurate information to the (potential) end customer, regardless of their experience or seniority with the company (Stellaris' Customer).  The quotes that are generated will be stored in a Microsoft Access database and can be recalled and modified as required.  Subsequent builds will incorporate drawing outputs as a starting point for designers.  This not only reduces turn-around time for the design phase, but also reduces any potential back-and-forth between sales and design.
 
-In this wiki, you will find references to coding standards and other troubleshooting/reference material.
+In this wiki, you will find references to coding standards, version information and other troubleshooting/reference material.
 
 # Project Standards
 Here you will find Stellaris standards for various project elements. These include C# coding practices, database creation and storage, and others as they arise.
