@@ -20,6 +20,12 @@ Here you will find Stellaris standards for various project elements. These inclu
 |  |  | <strong></strong><em>description</em> |
 |  |  | <strong></strong><em>description</em> |
 
+## Git
+### Commit Message Convention
+This section to be expanded upon in the future.
+
+Read [this article](https://chris.beams.io/posts/git-commit/) about writing good commit messages
+
 
 # Released Versions
 TBD
